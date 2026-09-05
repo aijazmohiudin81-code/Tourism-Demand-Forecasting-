@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Streamlit
+.streamlit/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Model artifacts (uncomment if models are too large for Git)
+# models/*/*.pkl
+
+# SQLite database
+database/*.db
+
+# Outputs
+outputs/forecasts/*.csv
+outputs/figures/*.png
+outputs/reports/*.pdf
+
+# IDEs
+.vscode/
+.idea/
