@@ -74,6 +74,7 @@ st.markdown("""
         border-radius: 8px;
         padding: 1.2rem;
         background-color: #f4f8fa;
+        color: #1a1a1a;
         border: 1px solid #dbe6ec;
         margin-bottom: 1rem;
         line-height: 1.6;
