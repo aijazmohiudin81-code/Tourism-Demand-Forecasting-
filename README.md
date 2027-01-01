@@ -1,5 +1,7 @@
 # 🏔️ Tourism Demand Forecasting: Jammu & Kashmir (J&K)
 
+**Live Demo:** https://jk-tourism-forecasting.streamlit.app
+
 > **Third Year (TY) College Data Science / Machine Learning Project**  
 > An end-to-end time-series forecasting, benchmarking, and exploratory analytics platform for **Jammu & Kashmir Tourism**, developed using **Python**, **Streamlit**, **SARIMA**, **XGBoost**, and **SQLite**.
 
